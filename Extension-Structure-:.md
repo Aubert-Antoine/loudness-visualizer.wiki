@@ -1,4 +1,4 @@
-# Extension Structure : 
+**Extension Structure : **
 
 ### Different kind of scripts :
 
