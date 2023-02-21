@@ -1,1 +1,1 @@
-_Sidebar
+The Wiki section provide information about the project, documentation and also tips for anyone who would like to fork and modify the extension.
